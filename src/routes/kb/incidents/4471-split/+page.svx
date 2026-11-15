@@ -4,7 +4,7 @@ title: '#4471 · three problems, not one'
 owner: support desk
 status: draft
 reviewed: 2026-11-01
-signature: "Sasha D'Costa"
+signature: "v1.eyJzdWIiOiIzOTU2IiwiYXVkIjoiY2hhbGxlbmdlOndoYXQtaXQtc2hvd3MiLCJpYXQiOjE3OTQ3MDkwMTYsImV4cCI6MTc5NDc5NTQxNn0.5Gwg0MV8y2oMDYorOrpwn1Jk031O5nF-tQLOmxz0emw"
 ---
 
 <script>
